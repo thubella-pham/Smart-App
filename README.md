@@ -80,7 +80,8 @@ The application uses the SMART on FHIR authorization framework to securely conne
 | --- | --- |
 | Launch type | Standalone patient launch |
 | FHIR version | R4 |
-| FHIR server | `https://launch.smarthealthit.org/` |
+| Sandbox launch service | https://launch.smarthealthit.org/ |
+| FHIR endpoint | Dynamically constructed SMART Health IT R4 simulator endpoint. |
 | Client ID | `my_web_app` |
 | Redirect URI | `https://thubella-pham.github.io/Smart-App/index.html` |
 | Authorization library | `fhirclient.js` version 3.0.1 |
@@ -132,7 +133,7 @@ The application uses the SMART Health IT R4 sandbox, which provides synthetic pa
 - The application is configured to connect to a test environment rather than a live clinical system.
 - The application uses SMART on FHIR authorization to request permission before accessing patient resources.
 - The application is a public client and does not contain a client secret in the GitHub repository.
-- The application does not intentionally store patient records in a separate database.
+- The application does not use a separate database to store patient records.
 - When a SMART Health Link is created, the IPS document is encrypted before it is uploaded to the public SHL demo service.
 - The SMART Health Link and QR code should be treated as private. Anyone who obtains the complete link may be able to access the shared information.
 
