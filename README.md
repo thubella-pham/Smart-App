@@ -179,6 +179,22 @@ flowchart TD
 - [SMART Health IT Sandbox](https://launch.smarthealthit.org/)
 - [FHIR Client JavaScript Library](https://github.com/smart-on-fhir/client-js)
 
+## Testing and verification
+
+The application was tested using the SMART Health IT R4 sandbox and synthetic patient data.
+
+The following functions were successfully verified:
+
+- GitHub Pages deployment and application access.
+- SMART patient authorization and patient selection.
+- Retrieval and display of patient FHIR resources.
+- Generation of the International Patient Summary (IPS).
+- Creation and encryption of a SMART Health Link.
+- Generation of a QR code.
+- Successful opening of the shared summary in the external SMART Health Link viewer.
+
+The testing confirmed that the application works from patient sign-in through generation and viewing of the shared health summary.
+
 ## Publishing
 
 This application is hosted using GitHub Pages.
